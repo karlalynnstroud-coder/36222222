@@ -1,15 +1,10 @@
 ---
 name: Custom issue template
-about: CLIENT FORWARD STATUS INVOICE COMPLERE returned
+about: Describe this issue template's purpose here.
 title: ''
-labels: bug, documentation, duplicate, enhancement, good first issue, help wanted,
-  invalid, question, wontfix
-assignees: karlalynnstroud-coder
+labels: ''
+assignees: ''
 
 ---
 
-Customer client information for returning items and not organizing info from the said specific client
 
-action to take
-code for amazon 
-October 15,2025
